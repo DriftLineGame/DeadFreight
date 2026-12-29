@@ -6,6 +6,8 @@ window.QA=[
 ["Starting out","What should we leave out in our first game?","Captains and Tricks. Play 3 rounds instead of 6.","simple short beginner learn"],
 ["Starting out","How many people can play, and how long does it take?","3 to 5 players. We think a full game is about 90 minutes, but we’re still testing that.","time length players"],
 ["Starting out","How do you win?","Have the most coins after round 6.","winner goal"],
+["Starting out","Why do later players start with more coins?","To make up for going first less often. Whoever goes first gets first pick of the crates, and the First Player marker moves left each round. With 4 players and 6 rounds, the first two players go first twice and the other two only once. In thousands of computer-played games without the extra coins, the fourth player won about 23% of the time and the first player 28%. With them, everyone won 24% to 26%.","starting offset fair 20 21 22 23 unfair balance advantage seat"],
+["Starting out","Why did Theo start with 26 coins in the full game video?","His captain is the Shipwright, who starts with 6 extra coins. 20 plus 6 is 26. Always add your captain’s coins to your normal starting coins.","playthrough offset 20 21 22 shipwright captain"],
 
 ["Insurance","Who pays who for insurance?","You pay your rivals <b>before</b> you sail. If your ship sinks, they pay you back a lot more. So you want them to charge you as little as possible.","premium cost buy sell shares"],
 ["Insurance","If my ship lands, do I get my insurance money back?","No. Your insurers keep it. That’s the price of being safe.","minus lose refund across"],
@@ -14,6 +16,8 @@ window.QA=[
 ["Insurance","Does the Old Firm pay more?","No, it <b>costs</b> more. If you sink, it pays the same as a rival would. It also always opens your hold when you sink, so don’t use it if you’re lying.","old market asks price"],
 ["Insurance","Can one rival take all 3 shares?","No. A rival can hold 2 at most in the same ship. You can’t insure your own.","maximum limit"],
 ["Insurance","What if nobody will insure me?","The Old Firm takes all 3 shares at its asking price. Nobody can trap you in port.","refuse stuck"],
+["Insurance","When does the Broker captain get a coin?","Once a round, if rivals take all 3 of your shares. If the Old Firm takes even one, you get nothing.","adaeze bell bank fully insured people"],
+["Insurance","Does Broker’s Desk pay for shares the Old Firm takes?","No. Take 1 coin for each share a rival buys in your ship.","improvement upgrade bank 12"],
 
 ["Prices","Is there one price for buying and another for selling?","There’s one market price for both. You pay it at the Docks. When you land, you get it <b>plus</b> the port’s bonus.","market buy sell effect"],
 ["Prices","Why does the price go down when I sell?","You’ve just added more of that good to the market, so it’s worth less. It drops 1 for each crate you sell, but never below 3.","minus drop across land"],
@@ -53,6 +57,8 @@ window.QA=[
 ["Sinking and Inquiries","How will anyone know I sank on purpose?","They won’t, unless they insured you and call an Inquiry. If somebody sinks every round, stop insuring them cheaply and start looking.","drilled discover find out"],
 ["Sinking and Inquiries","What is the Deep?","Your own face-down pile of sunk cargo. Nobody looks in it until the game ends, not even you.","sunk pile"],
 ["Sinking and Inquiries","Can I get Rocks back from my Deep?","No, they’re gone for the rest of the game. You start with 4, so that’s two big lies that work.","run out used up"],
+["Sinking and Inquiries","What does Slippery Clerk do?","Play it when someone calls an Inquiry on you. Your hold stays shut and nobody else can call. Every insurer pays you as normal, the caller too, but the caller doesn’t pay the extra 8.","trick cancel paid in full"],
+["Sinking and Inquiries","Does Slippery Clerk work on the Old Firm?","Yes. The Old Firm opening your hold counts as an Inquiry.","trick bank"],
 
 ["Secrets","Is my hand secret?","Yes. Your crates, Rocks, hull and Tricks are all hidden. But everyone sees each crate as you buy it, and that’s how they catch liars.","hidden cards know"],
 ["Secrets","Do I have to show how many coins I have?","Yes. Coins, Debts and Black Marks stay out in the open.","money hidden open"],
