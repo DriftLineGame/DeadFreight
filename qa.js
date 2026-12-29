@@ -2,6 +2,7 @@
    To add a question, copy one line and change it: [topic, question, answer, extra search words (optional)]
    Topics: Starting out, Insurance, Prices, The Docks, Your hull, Loading and sailing, Sinking and Inquiries, Secrets, Money and winning, Paper game */
 window.QA=[
+["Starting out","What’s the fastest way to teach a group?","Set up the game, then watch the 6-minute video at the top of this page together. It plays one full round and explains why each step happens. Then start your own game.","learn teach new players video quick first time"],
 ["Starting out","I don’t really play games. Is this for me?","If you can keep a straight face, yes. You fill a box, tell people what’s in it, and see who believes you. Someone who knows the game can run the board while you play.","dad family complicated complex hard easy beginner"],
 ["Starting out","What should we leave out in our first game?","Captains and Tricks. Play 3 rounds instead of 6.","simple short beginner learn"],
 ["Starting out","How many people can play, and how long does it take?","3 to 5 players. We think a full game is about 90 minutes, but we’re still testing that.","time length players"],
